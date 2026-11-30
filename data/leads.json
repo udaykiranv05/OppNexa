@@ -1785,7 +1785,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/240s",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -1811,9 +1810,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -2356,7 +2355,7 @@
     "agency": "",
     "agency_number": "M0152",
     "posting_date": "7/23/2026",
-    "due_date": "11/20/2026",
+    "due_date": "11/30/2026",
     "due_time": "10:00 AM",
     "opportunity_type": "",
     "estimated_value": "",
@@ -2369,10 +2368,10 @@
     "bid_response_url": "https://supplierservice.sanantonio.gov/irj/portal",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "Exempt (Attorney or Texas SmartBuy Member)",
-    "last_modified": "11/13/2026 10:01 am",
+    "last_modified": "11/29/2026 10:01 am",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "Zone - 1; Zone - 2; Zone - 3; Zone - 4; Zone - 5;",
-    "addendum_details": "11/6/2026 8:35 am: EXTENDED UNTIL 11/20 10/23/2026 9:08 am: Extending until November 6, 2026 10/14/2026 8:41 am: ext to 10-23 10/7/2026 8:56 am: Extended again until 10-14 9/30/2026 9:50 am: Extended to 10-7 9/23/2026 8:57 am: Extended until 9-30 9/11/2026 9:07 am: Addendum to extend closing date to September 23, 2026 at 10 am CT 9/11/2026 9:07 am: Addendum to extend closing date to September 23, 2026 at 10 am CT 9/4/2026 8:37 am: to extend until 9-11 8/28/2026 9:26 am: Extended until September 4, 2026 8/21/2026 1:33 am: Extended until 8-28 8/14/2026 9:48 am: Extended until 8/21 8/14/2026 9:47 am: Extended until 8/21 8/7/2026 9:47 am: Extension until 8/7/2026",
+    "addendum_details": "11/20/2026 9:39 am: extended to 11-30 11/6/2026 8:35 am: EXTENDED UNTIL 11/20 10/23/2026 9:08 am: Extending until November 6, 2026 10/14/2026 8:41 am: ext to 10-23 10/7/2026 8:56 am: Extended again until 10-14 9/30/2026 9:50 am: Extended to 10-7 9/23/2026 8:57 am: Extended until 9-30 9/11/2026 9:07 am: Addendum to extend closing date to September 23, 2026 at 10 am CT 9/11/2026 9:07 am: Addendum to extend closing date to September 23, 2026 at 10 am CT 9/4/2026 8:37 am: to extend until 9-11 8/28/2026 9:26 am: Extended until September 4, 2026 8/21/2026 1:33 am: Extended until 8-28 8/14/2026 9:48 am: Extended until 8/21 8/14/2026 9:47 am: Extended until 8/21 8/7/2026 9:47 am: Extension until 8/7/2026",
     "keyword_relevance": "Unverified / likely unrelated",
     "relevance_notes": "Search result was returned for a configured keyword, but title/description does not independently confirm healthcare IT relevance. Review manually.",
     "detail_extraction_status": "Completed; some fields may be unavailable on the source page",
@@ -2386,7 +2385,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -2395,9 +2393,9 @@
       "Application Modernization",
       "Data Integration",
       "API Integration",
+      "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -2405,9 +2403,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-15",
-    "stored_at_utc": "2026-11-15T04:22:58+00:00",
-    "stored_at_local": "2026-11-14T22:22:58-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -2874,7 +2872,7 @@
     "bid_response_url": "https://www.cvcog.org/solicitations-procurements/",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Exempt (Attorney or Texas SmartBuy Member)",
-    "last_modified": "11/23/2026 5:01 pm",
+    "last_modified": "11/29/2026 5:01 pm",
     "highway_districts": "",
     "zones": "",
     "addendum_details": "11/17/2026 4:36 pm: Addendum 3 - Passenger Door Clarification 11/13/2026 4:41 pm: Addendum 2 - Q&A Response 11/6/2026 2:59 pm: The above-referenced solicitation is hereby amended as follows: 1. The deadline for proposal submission is hereby extended to November 30, 2026, at 5:00 PM Central Time. 2. The maximum proposal page limit is hereby increased to forty-five (45) pages. All other submission requirements remain unchanged.",
@@ -2911,9 +2909,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -2936,7 +2934,7 @@
     "bid_response_url": "https://hccs.bonfirehub.com/portal/?tab=login",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Exempt (Attorney or Texas SmartBuy Member)",
-    "last_modified": "11/23/2026 2:01 pm",
+    "last_modified": "11/29/2026 2:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "11/19/2026 4:27 pm: Please be advised that this Addendum is issued to extend the deadline for the final proposal submission date. The updated schedule is as follows: •New Proposal Submission Deadline: Monday, November 30, 2026, at 2:00PM",
@@ -2948,6 +2946,7 @@
     "matched_keywords": [
       "Electronic Health Record",
       "Electronic Medical Record",
+      "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
@@ -2972,9 +2971,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -11756,7 +11755,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6100019771",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -11782,9 +11780,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -14832,7 +14830,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/COOP2026SOL-00009",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -14858,9 +14855,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -16606,7 +16603,7 @@
   {
     "solicitation_id": "HHS0017150",
     "title": "Human Resources, Payroll, Time, Labor, and Leave Services",
-    "status": "Posted",
+    "status": "Addendum Posted",
     "agency": "",
     "agency_number": "529",
     "posting_date": "10/21/2026",
@@ -16623,10 +16620,10 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "10/21/2026 8:56 am",
+    "last_modified": "11/29/2026 10:31 am",
     "highway_districts": "",
     "zones": "",
-    "addendum_details": "",
+    "addendum_details": "11/10/2026 8:14 am: Addendum 3 posted 11.10.26 11/10/2026 7:29 am: Addendum 2 posted 11.10.26 10/28/2026 9:28 am: Addendum 1 posted 10-28-2026",
     "keyword_relevance": "Unverified / likely unrelated",
     "relevance_notes": "Search result was returned for a configured keyword, but title/description does not independently confirm healthcare IT relevance. Review manually.",
     "detail_extraction_status": "Completed; some fields may be unavailable on the source page",
@@ -16634,25 +16631,33 @@
     "url": "https://www.txsmartbuy.gov/esbd/HHS0017150",
     "matched_keywords": [
       "Electronic Health Record",
+      "Electronic Medical Record",
+      "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
+      "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
+      "Application Development",
+      "Application Modernization",
+      "Data Integration",
+      "API Integration",
       "Cloud Migration",
       "Managed Security Services",
+      "Healthcare Cybersecurity",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
       "Texas Department of State Health Services",
-      "Texas Medicaid"
+      "Texas Medicaid",
+      "Integrated Eligibility"
     ],
-    "date_found": "2026-10-22",
-    "stored_at_utc": "2026-10-22T04:02:54+00:00",
-    "stored_at_local": "2026-10-21T23:02:54-05:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -16868,7 +16873,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/RFP-ES-EN-ENBROK-10-26",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -16894,9 +16898,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -16930,7 +16934,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/RFP-RFP26-15",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -16956,9 +16959,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -22089,7 +22092,7 @@
     "bid_response_url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=TexasTech",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "CTCD",
-    "last_modified": "11/23/2026 12:01 pm",
+    "last_modified": "11/29/2026 12:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "Zone - 1; Zone - 2; Zone - 3; Zone - 4; Zone - 5; Attachment URL: https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=TexasTech",
     "addendum_details": "",
@@ -22101,6 +22104,7 @@
     "matched_keywords": [
       "Electronic Health Record",
       "Electronic Medical Record",
+      "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
@@ -22125,9 +22129,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -23568,7 +23572,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -23580,7 +23583,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -23588,9 +23590,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -24163,7 +24165,7 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Exempt (Attorney or Texas SmartBuy Member)",
-    "last_modified": "11/23/2026 2:01 pm",
+    "last_modified": "11/29/2026 2:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -24175,6 +24177,7 @@
     "matched_keywords": [
       "Electronic Health Record",
       "Electronic Medical Record",
+      "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
@@ -24199,9 +24202,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -28946,7 +28949,6 @@
       "Electronic Health Record",
       "Electronic Medical Record",
       "Health Information Exchange",
-      "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
@@ -28961,18 +28963,16 @@
       "API Integration",
       "Cloud Migration",
       "Managed Security Services",
-      "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
       "Texas Department of State Health Services",
-      "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -29069,7 +29069,6 @@
       "Electronic Health Record",
       "Electronic Medical Record",
       "Health Information Exchange",
-      "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
@@ -29084,18 +29083,16 @@
       "API Integration",
       "Cloud Migration",
       "Managed Security Services",
-      "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
       "Texas Department of State Health Services",
-      "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -29486,7 +29483,7 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/23/2026 3:01 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -29523,9 +29520,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -29957,7 +29954,7 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/23/2026 3:01 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -29994,9 +29991,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -32595,7 +32592,7 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/23/2026 2:02 pm",
+    "last_modified": "11/29/2026 2:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "Zone - 1; Zone - 2; Zone - 3; Zone - 4; Zone - 5;",
     "addendum_details": "",
@@ -32632,9 +32629,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -33491,7 +33488,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/554-27-003",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -33517,9 +33513,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -34160,7 +34156,7 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/23/2026 3:01 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "",
     "zones": "",
     "addendum_details": "",
@@ -34197,9 +34193,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -34383,7 +34379,7 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Exempt (Attorney or Texas SmartBuy Member)",
-    "last_modified": "11/23/2026 11:01 am",
+    "last_modified": "11/29/2026 11:01 am",
     "highway_districts": "",
     "zones": "",
     "addendum_details": "11/13/2026 12:25 pm: Addendum 1",
@@ -34420,9 +34416,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -35877,7 +35873,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -35889,7 +35884,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -35897,9 +35891,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -36848,7 +36842,7 @@
     "bid_response_url": "https://tdcj.bonfirehub.com",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "CTCD",
-    "last_modified": "11/23/2026 3:02 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -36885,9 +36879,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -37231,7 +37225,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -37254,9 +37247,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -37704,7 +37697,7 @@
     "bid_response_url": "https://tdcj.bonfire.com/projects",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/23/2026 3:01 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "11/12/2026 10:18 am: A001",
@@ -37741,9 +37734,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -37780,7 +37773,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -37803,9 +37795,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -38026,7 +38018,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -38038,7 +38029,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -38046,9 +38036,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -38390,7 +38380,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/GMP2",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -38416,9 +38405,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -38503,7 +38492,7 @@
     "bid_response_url": "https://tdcj.bonfirehub.com/projects",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "CTCD",
-    "last_modified": "11/23/2026 3:02 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts Attachment URL: https://tdcj.bonfirehub.com/projects",
     "zones": "",
     "addendum_details": "",
@@ -38540,9 +38529,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -39139,7 +39128,7 @@
     "bid_response_url": "https://tdcj.bonfirehub.com/projects",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "CTCD",
-    "last_modified": "11/23/2026 3:01 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts Attachment URL: https://tdcj.bonfirehub.com/projects",
     "zones": "",
     "addendum_details": "",
@@ -39176,9 +39165,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -39425,7 +39414,7 @@
     "bid_response_url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=TexasTech",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "CTCD",
-    "last_modified": "11/23/2026 4:31 pm",
+    "last_modified": "11/29/2026 4:31 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -39462,9 +39451,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -43504,7 +43493,7 @@
     "bid_response_url": "https://tdcj.bonfirehub.com",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "CTCD",
-    "last_modified": "11/23/2026 3:02 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -43541,9 +43530,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -45269,10 +45258,10 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/25/2026 12:12 pm",
+    "last_modified": "11/30/2026 7:59 am",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "Zone - 1; Zone - 2; Zone - 3; Zone - 4; Zone - 5;",
-    "addendum_details": "11/25/2026 12:12 pm: Addendum 1 11/24/2026 2:37 pm: See attachment TMD27-TSG-0046340 Addendum 1 11/24/2026 2:37 pm: See attachment TMD27-TSG-0046340 Addendum 1 11/24/2026 2:35 pm: See attachment TMD27-TSG-0046340 Addendum 1",
+    "addendum_details": "11/30/2026 7:59 am: Addendum 1 corrected 11/25/2026 12:12 pm: Addendum 1 11/24/2026 2:37 pm: See attachment TMD27-TSG-0046340 Addendum 1 11/24/2026 2:37 pm: See attachment TMD27-TSG-0046340 Addendum 1 11/24/2026 2:35 pm: See attachment TMD27-TSG-0046340 Addendum 1",
     "keyword_relevance": "Unverified / likely unrelated",
     "relevance_notes": "Search result was returned for a configured keyword, but title/description does not independently confirm healthcare IT relevance. Review manually.",
     "detail_extraction_status": "Completed; some fields may be unavailable on the source page",
@@ -45284,6 +45273,7 @@
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
+      "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
       "Medicaid Management Information System",
@@ -45299,11 +45289,15 @@
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
-      "Texas Medicaid"
+      "Machine Learning",
+      "Texas Health and Human Services Commission",
+      "Texas Department of State Health Services",
+      "Texas Medicaid",
+      "Integrated Eligibility"
     ],
-    "date_found": "2026-11-27",
-    "stored_at_utc": "2026-11-27T12:55:30+00:00",
-    "stored_at_local": "2026-11-27T06:55:30-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -45405,7 +45399,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -45417,7 +45410,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -45425,9 +45417,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -45829,7 +45821,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -45852,9 +45843,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -46199,7 +46190,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -46211,7 +46201,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -46219,9 +46208,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -46316,7 +46305,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/RFP-01-SBA-27-290",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -46342,9 +46330,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -46445,7 +46433,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -46457,7 +46444,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -46465,9 +46451,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -46872,7 +46858,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -46895,9 +46880,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -47055,7 +47040,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/26-029C",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -47081,9 +47065,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -47555,7 +47539,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -47567,7 +47550,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -47575,9 +47557,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48279,7 +48261,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48302,9 +48283,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48341,7 +48322,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48364,9 +48344,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48403,7 +48383,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48426,9 +48405,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48465,7 +48444,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48488,9 +48466,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48527,7 +48505,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48550,9 +48527,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48589,7 +48566,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48612,9 +48588,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48651,7 +48627,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48674,9 +48649,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48713,7 +48688,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48736,9 +48710,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48775,7 +48749,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48798,9 +48771,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48837,7 +48810,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48860,9 +48832,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48899,7 +48871,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48922,9 +48893,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -48961,7 +48932,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -48984,9 +48954,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -49023,7 +48993,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -49046,9 +49015,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -49085,7 +49054,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -49108,9 +49076,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -49147,7 +49115,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -49170,9 +49137,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -49746,7 +49713,6 @@
       "Electronic Health Record",
       "Electronic Medical Record",
       "Health Information Exchange",
-      "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
@@ -49761,18 +49727,16 @@
       "API Integration",
       "Cloud Migration",
       "Managed Security Services",
-      "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
       "Texas Department of State Health Services",
-      "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -49988,7 +49952,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6511-57-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50014,9 +49977,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50050,7 +50013,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6511-61-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50076,9 +50038,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50112,7 +50074,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6511-56-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50138,9 +50099,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50174,7 +50135,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6511-60-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50200,9 +50160,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50236,7 +50196,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6511-59-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50262,9 +50221,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50298,7 +50257,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6512-22-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50324,9 +50282,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50360,7 +50318,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6513-16-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50386,9 +50343,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50422,7 +50379,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6511-55-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50448,9 +50404,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50484,7 +50440,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6511-58-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50510,9 +50465,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50546,7 +50501,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/6512-18-001_1226",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -50572,9 +50526,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50614,7 +50568,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -50626,7 +50579,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -50634,9 +50586,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -50782,7 +50734,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/20/2026 2:02 pm",
+    "last_modified": "11/29/2026 10:31 am",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "11/20/2026 2:02 pm: Solicitation Addendum No. 2 See attached sign in sheets for the mandatory on-site visits on November 13, 2026, 9:00 AM and November 17, 2026, 9:00 AM. 11/16/2026 9:54 am: Response deadline revised t 11/30 as per Addendum NO. 1 11/12/2026 1:21 pm: Response deadline has change. Response to this IFB has been extended from November 26, 2026, 10:30AM to November 30, 2026, 10:30AM. 11/12/2026 1:19 pm: Solicitation Addendum No. 1 - 11/12/2026 Please refer to the PCS 137 IFB Solicitation per Addendum No. 1 and the Exhibit C Pricing Sheet Per Addendum No. 1. The Procurement Schedule has been revised as follows: Response deadline has change. Response to this IFB has been extended from November 26, 2026, 10:30AM to November 30, 2026, 10:30AM.",
@@ -50819,9 +50771,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-23",
-    "stored_at_utc": "2026-11-23T13:27:01+00:00",
-    "stored_at_local": "2026-11-23T07:27:01-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -51653,7 +51605,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "CTCD",
-    "last_modified": "11/23/2026 2:02 pm",
+    "last_modified": "11/29/2026 2:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -51690,9 +51642,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -51832,7 +51784,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -51844,7 +51795,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -51852,9 +51802,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -52210,7 +52160,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/2027-001-1",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -52236,9 +52185,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -52697,7 +52646,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/RFQ-TRN26-07",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -52723,9 +52671,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -52809,7 +52757,7 @@
     "bid_response_url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=TAMU",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/23/2026 2:01 pm",
+    "last_modified": "11/29/2026 2:01 pm",
     "highway_districts": "District 17, View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -52821,6 +52769,7 @@
     "matched_keywords": [
       "Electronic Health Record",
       "Electronic Medical Record",
+      "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
@@ -52845,9 +52794,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -52887,7 +52836,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -52899,7 +52847,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -52907,9 +52854,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -53086,7 +53033,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -53098,7 +53044,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -53106,9 +53051,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -53345,7 +53290,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -53357,7 +53301,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -53365,9 +53308,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -53407,7 +53350,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -53419,7 +53361,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -53427,9 +53368,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -54084,7 +54025,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -54096,7 +54036,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -54104,9 +54043,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -54312,7 +54251,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "Exempt (Attorney or Texas SmartBuy Member)",
-    "last_modified": "11/23/2026 2:02 pm",
+    "last_modified": "11/29/2026 2:01 pm",
     "highway_districts": "District 11, District 12, District 20, View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -54324,6 +54263,7 @@
     "matched_keywords": [
       "Electronic Health Record",
       "Electronic Medical Record",
+      "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
       "Clinical Information System",
@@ -54348,9 +54288,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -55911,7 +55851,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -55923,7 +55862,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -55931,9 +55869,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -56095,7 +56033,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -56107,7 +56044,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -56115,9 +56051,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -56635,7 +56571,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -56658,9 +56593,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -57182,7 +57117,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/HHS0018122",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -57208,9 +57142,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -58036,7 +57970,7 @@
     "bid_response_url": "https://procurement.opengov.com/portal/tfctexas/projects/305685",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "11/23/2026 3:01 pm",
+    "last_modified": "11/29/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts Attachment URL: https://procurement.opengov.com/portal/tfctexas/projects/305685",
     "zones": "",
     "addendum_details": "",
@@ -58073,9 +58007,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -59470,7 +59404,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -59482,7 +59415,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -59490,9 +59422,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -59834,7 +59766,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/HHS0017920v2",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -59860,9 +59791,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -59896,7 +59827,6 @@
     "url": "https://www.txsmartbuy.gov/esbd/HHS0018111",
     "matched_keywords": [
       "Electronic Health Record",
-      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -59922,9 +59852,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -60265,7 +60195,6 @@
       "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
-      "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
       "Electronic Visit Verification",
@@ -60288,9 +60217,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -61354,7 +61283,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -61366,7 +61294,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -61374,9 +61301,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -61537,7 +61464,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -61549,7 +61475,6 @@
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
@@ -61557,9 +61482,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-29",
-    "stored_at_utc": "2026-11-29T12:20:34+00:00",
-    "stored_at_local": "2026-11-29T06:20:34-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
@@ -63818,7 +63743,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "Exempt (Attorney or Texas SmartBuy Member)",
-    "last_modified": "11/23/2026 10:01 am",
+    "last_modified": "11/29/2026 10:01 am",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -63835,7 +63760,6 @@
       "Healthcare Information System",
       "Clinical Information System",
       "Hospital Information System",
-      "Electronic Visit Verification",
       "Medicaid Management Information System",
       "Public Health Information System",
       "Healthcare Analytics",
@@ -63845,17 +63769,18 @@
       "Data Integration",
       "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
-      "IT Staff Augmentation",
+      "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
       "Texas Department of State Health Services",
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-11-30",
+    "stored_at_utc": "2026-11-30T14:10:31+00:00",
+    "stored_at_local": "2026-11-30T08:10:31-06:00",
     "detail_read_ok": true
   },
   {
