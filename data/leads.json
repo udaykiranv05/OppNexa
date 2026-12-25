@@ -20927,9 +20927,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -20939,9 +20940,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -43398,7 +43399,6 @@
       "Application Development",
       "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
@@ -43410,9 +43410,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -52104,10 +52104,11 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
+      "Application Modernization",
       "Data Integration",
       "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -52117,9 +52118,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -56351,9 +56352,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -61287,9 +61288,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -62819,11 +62820,11 @@
   {
     "solicitation_id": "601440000053716",
     "title": "Secure Document Shredding and Hardware Destruction",
-    "status": "Posted",
+    "status": "Addendum Posted",
     "agency": "",
     "agency_number": "601",
     "posting_date": "11/24/2026",
-    "due_date": "12/28/2026",
+    "due_date": "12/31/2026",
     "due_time": "3:00 PM",
     "opportunity_type": "",
     "estimated_value": "",
@@ -62836,7 +62837,7 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "CTCD",
-    "last_modified": "11/24/2026 7:01 am",
+    "last_modified": "12/24/2026 3:01 pm",
     "highway_districts": "",
     "zones": "",
     "addendum_details": "",
@@ -62873,9 +62874,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-11-24",
-    "stored_at_utc": "2026-11-24T14:06:17+00:00",
-    "stored_at_local": "2026-11-24T08:06:17-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -67041,9 +67042,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -67395,7 +67396,6 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
@@ -67410,9 +67410,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -67519,7 +67519,6 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
@@ -67534,9 +67533,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -67705,7 +67704,6 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
@@ -67720,9 +67718,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -68258,9 +68256,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -69316,10 +69314,11 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
+      "Application Modernization",
       "Data Integration",
       "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -69329,9 +69328,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -69900,7 +69899,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "CTCD",
-    "last_modified": "12/18/2026 3:01 pm",
+    "last_modified": "12/24/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -69937,9 +69936,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-21",
-    "stored_at_utc": "2026-12-21T11:00:17+00:00",
-    "stored_at_local": "2026-12-21T05:00:17-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -70059,9 +70058,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -71431,10 +71430,11 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
+      "Application Modernization",
       "Data Integration",
       "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -71444,9 +71444,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -71863,7 +71863,6 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
@@ -71878,9 +71877,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -72111,7 +72110,6 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
@@ -72126,9 +72124,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -72235,10 +72233,11 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
+      "Application Modernization",
       "Data Integration",
       "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -72248,9 +72247,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -73355,7 +73354,7 @@
     "bid_response_url": "",
     "posting_requirement": "21+ Days for Solicitation Notice",
     "procurement_certification": "Exempt (Attorney or Texas SmartBuy Member)",
-    "last_modified": "12/22/2026 7:07 am",
+    "last_modified": "12/24/2026 2:02 pm",
     "highway_districts": "District 11, District 20, View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -73392,9 +73391,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -73417,7 +73416,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "12/18/2026 2:47 pm",
+    "last_modified": "12/24/2026 10:32 am",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "12/18/2026 2:47 pm: HHS0018067 - Addendum 2 12/17/2026 8:36 am: HHS0018067 Addendum 1",
@@ -73428,6 +73427,7 @@
     "url": "https://www.txsmartbuy.gov/esbd/HHS0018067",
     "matched_keywords": [
       "Electronic Health Record",
+      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
       "Healthcare Information System",
@@ -73453,9 +73453,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-21",
-    "stored_at_utc": "2026-12-21T11:00:17+00:00",
-    "stored_at_local": "2026-12-21T05:00:17-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -73559,10 +73559,10 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
+      "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
@@ -73573,9 +73573,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -73876,9 +73876,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -73938,9 +73938,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -74124,9 +74124,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -76695,7 +76695,6 @@
       "Application Development",
       "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
@@ -76707,9 +76706,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -77198,9 +77197,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -77260,9 +77259,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -82940,9 +82939,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -82952,9 +82952,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -83566,9 +83566,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -83591,7 +83591,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "Dual CTCD/CTCM certification",
-    "last_modified": "12/22/2026 8:05 am",
+    "last_modified": "12/24/2026 10:32 am",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "12/22/2026 8:05 am: Please refer to the Addendum 1 Solicitation Q&A document, question and answer sections. PCS 121 to be signed and included with respondent bid submission.",
@@ -83628,9 +83628,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -84445,7 +84445,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "CTCD",
-    "last_modified": "12/14/2026 3:16 pm",
+    "last_modified": "12/24/2026 3:02 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -84455,23 +84455,36 @@
     "source_page_title": "ESBD",
     "url": "https://www.txsmartbuy.gov/esbd/IW274886",
     "matched_keywords": [
+      "Electronic Health Record",
+      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
+      "Healthcare Information System",
       "Clinical Information System",
+      "Hospital Information System",
+      "Electronic Visit Verification",
+      "Medicaid Management Information System",
+      "Public Health Information System",
+      "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
       "Application Modernization",
+      "Data Integration",
+      "API Integration",
+      "Cloud Migration",
       "Managed Security Services",
+      "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
+      "Texas Department of State Health Services",
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-15",
-    "stored_at_utc": "2026-12-15T23:37:29+00:00",
-    "stored_at_local": "2026-12-15T17:37:29-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -84543,7 +84556,7 @@
     "bid_response_url": "",
     "posting_requirement": "14+ Days for Entire Solicitation Package",
     "procurement_certification": "CTCD",
-    "last_modified": "12/14/2026 3:06 pm",
+    "last_modified": "12/24/2026 3:01 pm",
     "highway_districts": "District 1, District 2, District 3, District 4, District 5, District 6, District 7, District 8, District 9, District 10, District 11, District 12, District 13, District 14, District 15, District 16, District 17, District 18, District 19, District 20, District 21, District 22, District 23, District 24, District 25 View Highway Districts",
     "zones": "",
     "addendum_details": "",
@@ -84553,23 +84566,36 @@
     "source_page_title": "ESBD",
     "url": "https://www.txsmartbuy.gov/esbd/IW274825",
     "matched_keywords": [
+      "Electronic Health Record",
+      "Electronic Medical Record",
       "Health Information Exchange",
       "Health Information Technology",
+      "Healthcare Information System",
       "Clinical Information System",
+      "Hospital Information System",
+      "Electronic Visit Verification",
+      "Medicaid Management Information System",
+      "Public Health Information System",
+      "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
       "Application Modernization",
+      "Data Integration",
+      "API Integration",
+      "Cloud Migration",
       "Managed Security Services",
+      "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
       "Machine Learning",
       "Texas Health and Human Services Commission",
+      "Texas Department of State Health Services",
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-15",
-    "stored_at_utc": "2026-12-15T23:37:29+00:00",
-    "stored_at_local": "2026-12-15T17:37:29-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -85908,9 +85934,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -86488,9 +86514,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -92226,9 +92252,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -92238,9 +92265,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -92285,10 +92312,11 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
+      "Application Modernization",
       "Data Integration",
       "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -92298,9 +92326,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -92345,7 +92373,6 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
@@ -92360,9 +92387,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -92407,7 +92434,6 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
@@ -92422,9 +92448,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -92469,7 +92495,6 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
@@ -92484,9 +92509,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -92531,10 +92556,10 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
+      "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
@@ -92545,9 +92570,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -92592,10 +92617,10 @@
       "Public Health Information System",
       "Healthcare Analytics",
       "Healthcare Interoperability",
-      "Application Development",
       "Application Modernization",
       "Data Integration",
       "API Integration",
+      "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
@@ -92606,9 +92631,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -92655,8 +92680,8 @@
       "Healthcare Interoperability",
       "Application Development",
       "Application Modernization",
-      "Data Integration",
       "API Integration",
+      "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
@@ -92667,9 +92692,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-23",
-    "stored_at_utc": "2026-12-23T10:38:54+00:00",
-    "stored_at_local": "2026-12-23T04:38:54-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -93638,9 +93663,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -93700,9 +93725,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -93762,9 +93787,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -93824,9 +93849,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -93886,9 +93911,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -93948,9 +93973,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94010,9 +94035,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94060,7 +94085,6 @@
       "Application Development",
       "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
@@ -94072,9 +94096,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94122,7 +94146,6 @@
       "Application Development",
       "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
@@ -94134,9 +94157,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94184,7 +94207,6 @@
       "Application Development",
       "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
@@ -94196,9 +94218,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94246,7 +94268,6 @@
       "Application Development",
       "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
@@ -94258,9 +94279,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94308,7 +94329,6 @@
       "Application Development",
       "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
       "Managed Security Services",
       "Healthcare Cybersecurity",
@@ -94320,9 +94340,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94368,9 +94388,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -94380,9 +94401,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94428,9 +94449,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -94440,9 +94462,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94488,9 +94510,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -94500,9 +94523,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94548,9 +94571,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -94560,9 +94584,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94608,9 +94632,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -94620,9 +94645,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   },
   {
@@ -94668,9 +94693,10 @@
       "Healthcare Analytics",
       "Healthcare Interoperability",
       "Application Development",
+      "Application Modernization",
       "Data Integration",
-      "API Integration",
       "Cloud Migration",
+      "Managed Security Services",
       "Healthcare Cybersecurity",
       "IT Staff Augmentation",
       "Artificial Intelligence",
@@ -94680,9 +94706,9 @@
       "Texas Medicaid",
       "Integrated Eligibility"
     ],
-    "date_found": "2026-12-24",
-    "stored_at_utc": "2026-12-24T10:47:41+00:00",
-    "stored_at_local": "2026-12-24T04:47:41-06:00",
+    "date_found": "2026-12-25",
+    "stored_at_utc": "2026-12-25T10:56:25+00:00",
+    "stored_at_local": "2026-12-25T04:56:25-06:00",
     "detail_read_ok": true
   }
 ]
